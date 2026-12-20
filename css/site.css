@@ -163,3 +163,15 @@ pre {
 }
 
 .foot a { color: var(--accent); }
+
+a.download {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
