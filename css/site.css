@@ -169,6 +169,13 @@ pre {
 
 .foot a { color: var(--accent); }
 
+.foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin: 0 0 10px;
+}
+
 a.download {
   display: inline-block;
   background: var(--accent);
