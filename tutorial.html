@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MultiL tutorial</title>
+  <meta name="description" content="Tutorial for the MultiL editor: languages, validation, and terminal commands.">
+  <link rel="icon" href="assets/multil_app_icon.png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/multil_app_icon.png" alt="">
+        MultiL
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="download.html">Download</a>
+        <a href="install.html">Install</a>
+        <a href="tutorial.html" aria-current="page">Tutorial</a>
+        <a href="help.html">How to use</a>
+        <a href="donate.html">Donate</a>
+        <a href="license.html">License</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>MultiL tutorial</h1>
+    <p class="lead">This tutorial shows how to install MultiL, edit a file, choose a language, validate the file, and run a command from the MultiL terminal.</p>
+
+    <h2>1. Install and open MultiL</h2>
+    <ol>
+      <li>Download the package for your system from the <a href="download.html">Download</a> page.</li>
+      <li>Follow the <a href="install.html">Install</a> steps.</li>
+      <li>Open MultiL. A new tab named Untitled appears.</li>
+    </ol>
+
+    <h2>2. Write and save a file</h2>
+    <ol>
+      <li>Type or paste your text in the editor.</li>
+      <li>Choose <strong>File → Save</strong> or press Ctrl+S.</li>
+      <li>Give the file a name such as <code>hello.py</code> or <code>notes.md</code>.</li>
+      <li>A star on the tab means the file has unsaved changes.</li>
+    </ol>
+
+    <h2>3. Choose the language</h2>
+    <p>Open the <strong>Language</strong> menu and choose the language of the file. If the tab is still Plain Text, MultiL can also sniff untitled content and switch language when the text is clear.</p>
+    <p>The status bar shows the current language, encoding, line ending, and cursor position.</p>
+
+    <h2>4. Languages MultiL can edit</h2>
+    <p>MultiL highlights and can validate these languages:</p>
+    <ul class="lang-list">
+      <li>Plain Text</li>
+      <li>Markdown</li>
+      <li>JSON</li>
+      <li>XML</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>TypeScript</li>
+      <li>Python</li>
+      <li>Dart</li>
+      <li>Java</li>
+      <li>Kotlin</li>
+      <li>C</li>
+      <li>C++</li>
+      <li>Rust</li>
+      <li>Go</li>
+      <li>YAML</li>
+      <li>Terraform (HCL)</li>
+      <li>INI</li>
+      <li>Shell</li>
+      <li>CSV</li>
+    </ul>
+    <p>Highlighting and validation help you read and check a file. They do not install a compiler. To run a program, the matching tool must already be installed on your computer.</p>
+
+    <h2>5. Validate the file</h2>
+    <ol>
+      <li>Choose the correct language.</li>
+      <li>Click <strong>Validate</strong>, or use <strong>Tools → Validate Document</strong>.</li>
+      <li>Open <strong>Problems</strong> to read each issue and the suggested fix.</li>
+      <li>Use <strong>Fix</strong> only after you read the change.</li>
+    </ol>
+
+    <h2>6. Run commands from the MultiL terminal</h2>
+    <p>Standard edition includes a terminal. Enterprise edition does not.</p>
+    <ol>
+      <li>Open <strong>Tools → Terminal</strong>, or press Ctrl+`.</li>
+      <li>Type a command in the terminal box.</li>
+      <li>Press Enter, or use the run button.</li>
+      <li>To run the current editor line, select it or leave the cursor on it and press Ctrl+Enter.</li>
+    </ol>
+
+    <h3>Shells MultiL can use</h3>
+    <ul>
+      <li><strong>macOS and Linux:</strong> zsh, bash, and sh</li>
+      <li><strong>Windows:</strong> PowerShell, Command Prompt, PowerShell 7 if installed, Git Bash if installed, and WSL Bash if installed</li>
+    </ul>
+
+    <h3>Other places a command can run</h3>
+    <ul>
+      <li>macOS Terminal.app</li>
+      <li>iTerm2, if it is installed</li>
+      <li>Linux system terminal</li>
+      <li>Windows Terminal, if it is installed</li>
+      <li>An external PowerShell or Command Prompt window</li>
+      <li>tmux session <code>multil</code>, if tmux is installed</li>
+      <li>An already open Visual Studio Code terminal, after you allow Accessibility on macOS</li>
+    </ul>
+
+    <h3>Example commands</h3>
+    <p>These examples work only when the named tool is installed. MultiL runs the command you type. It does not add Python, Node, or a compiler by itself.</p>
+    <table>
+      <thead>
+        <tr><th>Language or task</th><th>macOS / Linux</th><th>Windows</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Show the current folder</td><td><code>pwd</code></td><td><code>cd</code></td></tr>
+        <tr><td>List files</td><td><code>ls</code></td><td><code>dir</code></td></tr>
+        <tr><td>Python</td><td><code>python3 hello.py</code></td><td><code>python hello.py</code></td></tr>
+        <tr><td>JavaScript</td><td><code>node app.js</code></td><td><code>node app.js</code></td></tr>
+        <tr><td>Dart</td><td><code>dart run</code></td><td><code>dart run</code></td></tr>
+        <tr><td>Java</td><td><code>javac Main.java</code> then <code>java Main</code></td><td><code>javac Main.java</code> then <code>java Main</code></td></tr>
+        <tr><td>C</td><td><code>gcc main.c -o main</code> then <code>./main</code></td><td><code>gcc main.c -o main.exe</code></td></tr>
+        <tr><td>C++</td><td><code>g++ main.cpp -o main</code> then <code>./main</code></td><td><code>g++ main.cpp -o main.exe</code></td></tr>
+        <tr><td>Rust</td><td><code>cargo run</code></td><td><code>cargo run</code></td></tr>
+        <tr><td>Go</td><td><code>go run main.go</code></td><td><code>go run main.go</code></td></tr>
+        <tr><td>Shell script</td><td><code>bash script.sh</code></td><td><code>bash script.sh</code></td></tr>
+        <tr><td>Check Git</td><td><code>git status</code></td><td><code>git status</code></td></tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      Interactive tools such as <code>vim</code>, <code>nvim</code>, <code>nano</code>, <code>less</code>, <code>top</code>, <code>htop</code>, and <code>tmux</code> need a real terminal. MultiL opens Terminal.app, iTerm2, or the system terminal for those commands.
+    </div>
+    <div class="warn">
+      A command can change files, install software, or use the network. Run only commands you understand. GRV is not responsible for the result of a command you run.
+    </div>
+
+    <h2>7. Change the appearance</h2>
+    <p>Open <strong>Settings → Preferences</strong> or <strong>View → Appearance</strong>. Choose Daylight, Night, High visibility, Paper, Ocean, or Focus. You can also change text size, line spacing, and stronger contrast.</p>
+
+    <h2>8. Next pages</h2>
+    <ul>
+      <li><a href="help.html">How to use</a> for shortcuts and menus</li>
+      <li><a href="download.html">Download</a> the official packages</li>
+      <li><a href="donate.html">Donate</a> if you want to support MultiL</li>
+    </ul>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      Copyright © 2026 GRV — Good Reliable Vision Software Solutions. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>

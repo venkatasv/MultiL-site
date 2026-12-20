@@ -18,7 +18,9 @@
         <a href="index.html">Home</a>
         <a href="download.html">Download</a>
         <a href="install.html">Install</a>
+        <a href="tutorial.html">Tutorial</a>
         <a href="help.html" aria-current="page">How to use</a>
+        <a href="donate.html">Donate</a>
         <a href="license.html">License</a>
         <a href="disclaimer.html">Disclaimer</a>
         <a href="privacy.html">Privacy</a>
@@ -57,6 +59,7 @@
       <li>View → Enable Word Wrap or the Wrap toolbar button.</li>
       <li>View → Zoom In and Zoom Out change text size.</li>
     </ul>
+    <p>MultiL supports these languages: Plain Text, Markdown, JSON, XML, HTML, CSS, JavaScript, TypeScript, Python, Dart, Java, Kotlin, C, C++, Rust, Go, YAML, Terraform (HCL), INI, Shell, and CSV. The step-by-step guide is on the <a href="tutorial.html">Tutorial</a> page.</p>
 
     <h2>Appearance</h2>
     <p>Open Settings → Preferences, or View → Appearance.</p>
@@ -81,10 +84,13 @@
     <h2>Terminal and Run (Standard edition)</h2>
     <ul>
       <li>Tools → Terminal, or Ctrl+`, opens the MultiL terminal.</li>
+      <li>Type a command and press Enter. Examples: <code>pwd</code>, <code>ls</code>, <code>python3 hello.py</code>, <code>node app.js</code>, <code>git status</code>.</li>
       <li>Ctrl+Enter runs the selected text or current line in the MultiL terminal.</li>
-      <li>You can also send a command to another shell you already use, such as Terminal.app, iTerm, tmux, Windows Terminal, or Visual Studio Code.</li>
+      <li>macOS and Linux can use zsh, bash, or sh. Windows can use PowerShell, Command Prompt, and, when installed, PowerShell 7, Git Bash, or WSL Bash.</li>
+      <li>You can also send a command to Terminal.app, iTerm2, a Linux system terminal, Windows Terminal, tmux, or an open Visual Studio Code terminal.</li>
+      <li><code>vim</code>, <code>nano</code>, <code>less</code>, <code>top</code>, <code>htop</code>, and <code>tmux</code> open in a real system terminal, because the MultiL panel is not a full TTY.</li>
     </ul>
-    <p>Enterprise edition does not include Terminal or Run.</p>
+    <p>MultiL runs the command you type. Python, Node, compilers, and Git must already be installed. Enterprise edition does not include Terminal or Run. More examples are in the <a href="tutorial.html">Tutorial</a>.</p>
     <div class="warn">
       A command you run can change files, install software, or reach the network. Run only commands you understand.
     </div>
