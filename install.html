@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install MultiL</title>
+  <link rel="icon" href="assets/multil_app_icon.png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/multil_app_icon.png" alt="">
+        MultiL
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="download.html">Download</a>
+        <a href="install.html" aria-current="page">Install</a>
+        <a href="help.html">How to use</a>
+        <a href="license.html">License</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Install</h1>
+    <p>These steps use an official GRV package. If MultiL is already open, quit it before replacing the app.</p>
+
+    <h2>macOS</h2>
+    <ol>
+      <li>Download <code>MultiL-macos.zip</code>.</li>
+      <li>Unzip it. The app inside is named <code>MultiL.app</code>.</li>
+      <li>Copy it into Applications. From Terminal, in the folder that contains <code>MultiL.app</code>:</li>
+    </ol>
+    <pre>ditto MultiL.app /Applications/MultiL.app
+xattr -cr /Applications/MultiL.app
+open /Applications/MultiL.app</pre>
+    <p>If macOS blocks the first launch, right-click <code>MultiL.app</code>, choose Open, then Open again. Or use System Settings → Privacy &amp; Security → Open Anyway.</p>
+    <p>Standard edition terminal handoff to Visual Studio Code needs Accessibility permission, which you turn on yourself in System Settings → Privacy &amp; Security → Accessibility.</p>
+
+    <h2>Windows</h2>
+    <ol>
+      <li>Download <code>MultiL-windows-x64.zip</code>.</li>
+      <li>Unzip the folder to a location you control, such as <code>Documents\MultiL</code>.</li>
+      <li>Run <code>multil.exe</code>.</li>
+    </ol>
+    <p>If Windows SmartScreen warns about an unrecognized app, confirm that the zip came from the official GRV release before you continue.</p>
+
+    <h2>Linux</h2>
+    <ol>
+      <li>Download <code>MultiL-linux-x64.tar.gz</code>.</li>
+      <li>Extract the archive.</li>
+      <li>From the extracted folder, run <code>./multil</code>.</li>
+    </ol>
+
+    <h2>Android and iOS</h2>
+    <p>Mobile builds are store or organization packages from GRV. Android uses the system file picker for files you choose. Install only the official package for your edition.</p>
+
+    <h2>Check the install</h2>
+    <ul>
+      <li>The window title is MultiL.</li>
+      <li>Help → About MultiL shows the version, edition, and GRV copyright.</li>
+      <li>The status bar shows Standard or Enterprise.</li>
+    </ul>
+
+    <div class="note">
+      Enterprise packages use the same install steps. Confirm About MultiL says Enterprise before deploying on a managed machine.
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      Copyright © 2026 GRV — Good Reliable Vision Software Solutions. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>

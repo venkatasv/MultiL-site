@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use MultiL</title>
+  <link rel="icon" href="assets/multil_app_icon.png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/multil_app_icon.png" alt="">
+        MultiL
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="download.html">Download</a>
+        <a href="install.html">Install</a>
+        <a href="help.html" aria-current="page">How to use</a>
+        <a href="license.html">License</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>How to use MultiL</h1>
+    <p>Open MultiL, then use File → New or File → Open. Each file opens in a tab. The status bar shows the language, line ending, encoding, and cursor position.</p>
+
+    <h2>Everyday editing</h2>
+    <table>
+      <thead>
+        <tr><th>Action</th><th>Where</th><th>Shortcut</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>New</td><td>File → New</td><td>Ctrl+N</td></tr>
+        <tr><td>Open</td><td>File → Open</td><td>Ctrl+O</td></tr>
+        <tr><td>Save</td><td>File → Save</td><td>Ctrl+S</td></tr>
+        <tr><td>Save As</td><td>File → Save As</td><td>Ctrl+Shift+S</td></tr>
+        <tr><td>Close tab</td><td>File → Close Tab</td><td>Ctrl+W</td></tr>
+        <tr><td>Find</td><td>Search → Find</td><td>Ctrl+F</td></tr>
+        <tr><td>Replace</td><td>Search → Replace</td><td>Ctrl+H</td></tr>
+        <tr><td>Go to line</td><td>Search → Go to line</td><td>Ctrl+G</td></tr>
+        <tr><td>Select all</td><td>Edit → Select All</td><td>Ctrl+A</td></tr>
+      </tbody>
+    </table>
+    <p>On macOS, use the same Control shortcuts shown in the menus. Hold Alt and drag to select a column.</p>
+
+    <h2>Language, encoding, and wrapping</h2>
+    <ul>
+      <li>Language menu: choose the document language, or leave Plain Text and let MultiL sniff untitled content.</li>
+      <li>Encoding menu: UTF-8 or UTF-8 BOM.</li>
+      <li>Encoding menu: Unix (LF), Windows (CRLF), or Mac (CR).</li>
+      <li>View → Enable Word Wrap or the Wrap toolbar button.</li>
+      <li>View → Zoom In and Zoom Out change text size.</li>
+    </ul>
+
+    <h2>Appearance</h2>
+    <p>Open Settings → Preferences, or View → Appearance.</p>
+    <ul>
+      <li>Samples: System, Daylight, Night, High visibility, Paper, Ocean, Focus.</li>
+      <li>Text size, line spacing, and Stronger contrast.</li>
+      <li>Preferences also shows contrast numbers for body, muted, keyword, and comment colors.</li>
+      <li>Tab size and word wrap stay in Preferences.</li>
+    </ul>
+
+    <h2>Validate and fix</h2>
+    <ol>
+      <li>Choose the correct language.</li>
+      <li>Use Tools → Validate Document, or the Validate toolbar button.</li>
+      <li>Open Tools → Problems Panel to read each issue.</li>
+      <li>Use Fix or Fix all only when MultiL offers a repair. Review the change before you save.</li>
+    </ol>
+    <div class="warn">
+      Validation and Fix are editing aids. They do not replace a compiler, a language server, or your own review. GRV is not responsible for a remaining bug in a file after validation.
+    </div>
+
+    <h2>Terminal and Run (Standard edition)</h2>
+    <ul>
+      <li>Tools → Terminal, or Ctrl+`, opens the MultiL terminal.</li>
+      <li>Ctrl+Enter runs the selected text or current line in the MultiL terminal.</li>
+      <li>You can also send a command to another shell you already use, such as Terminal.app, iTerm, tmux, Windows Terminal, or Visual Studio Code.</li>
+    </ul>
+    <p>Enterprise edition does not include Terminal or Run.</p>
+    <div class="warn">
+      A command you run can change files, install software, or reach the network. Run only commands you understand.
+    </div>
+
+    <h2>Save your work</h2>
+    <p>A star on a tab means the file has unsaved changes. Save before you close the tab or quit MultiL.</p>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      Copyright © 2026 GRV — Good Reliable Vision Software Solutions. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>

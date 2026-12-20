@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MultiL privacy</title>
+  <link rel="icon" href="assets/multil_app_icon.png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/multil_app_icon.png" alt="">
+        MultiL
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="download.html">Download</a>
+        <a href="install.html">Install</a>
+        <a href="help.html">How to use</a>
+        <a href="license.html">License</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Privacy</h1>
+    <p>MultiL is a local editor. It does not require an account.</p>
+
+    <h2>What stays on your device</h2>
+    <ul>
+      <li>Files you open or save stay in the places you choose.</li>
+      <li>Appearance, text size, tab size, and word wrap are stored on the device.</li>
+    </ul>
+
+    <h2>What MultiL does not do</h2>
+    <ul>
+      <li>MultiL does not upload your documents to a GRV server.</li>
+      <li>This source tree does not include analytics or advertising SDKs.</li>
+      <li>MultiL does not sell personal information.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>macOS Standard:</strong> the desktop build can run commands you choose. Visual Studio Code handoff needs Accessibility permission that you enable yourself.</li>
+      <li><strong>Enterprise:</strong> the terminal and Visual Studio Code automation are compiled out.</li>
+      <li><strong>Android:</strong> MultiL uses the system file picker for files you select. A release build may contact Google Play Integrity to confirm the app is an official GRV build. Document contents are not uploaded.</li>
+    </ul>
+
+    <p>A command you run yourself can still reach the network if that command does so.</p>
+    <p>The longer policy is in the project file <code>PRIVACY.md</code>.</p>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      Copyright © 2026 GRV — Good Reliable Vision Software Solutions. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
