@@ -220,10 +220,16 @@ a.download {
   margin: 12px 0;
 }
 
-.amounts span {
+.amounts span,
+.amounts a {
   background: var(--editor);
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 6px 12px;
   font-weight: 700;
+}
+
+.amounts a {
+  text-decoration: none;
+  color: var(--text);
 }
